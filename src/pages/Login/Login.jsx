@@ -1,7 +1,7 @@
 import React,{useState} from 'react'
 import './Login.css'
 import logo from '../../../netflix_react_assets/assets/Streamflix.ico'
-import {login ,signup} from '../../Firebase'
+import {login ,signup} from '../../api'
 const Login = () => {
   const [signState,setsignState]=useState("Sign In")
   const [name,setName]=useState("")
